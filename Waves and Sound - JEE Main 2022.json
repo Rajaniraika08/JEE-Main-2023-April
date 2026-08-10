@@ -1,0 +1,115 @@
+{
+  "chapter": "Waves and Sound",
+  "exam": "JEE Main 2022 (June)",
+  "questions": [
+    {
+      "question_number": 1,
+      "date_and_shift": "24 June - Shift 1",
+      "question": "The equations of two waves are given by:\ny1 = 5 sin 2pi(x - vt) cm\ny2 = 3 sin 2pi(x - vt + 1.5) cm\nThese waves are simultaneously passing through a string. The amplitude of the resulting wave is",
+      "options": {
+        "A": "2 cm",
+        "B": "4 cm",
+        "C": "5.8 cm",
+        "D": "8 cm"
+      },
+      "answer": "A"
+    },
+    {
+      "question_number": 2,
+      "date_and_shift": "24 June - Shift 2",
+      "question": "Two light beams of intensities in the ratio of 9:4 are allowed to interfere. The ratio of the intensity of maxima and minima will be :",
+      "options": {
+        "A": "2:3",
+        "B": "16:81",
+        "C": "25:169",
+        "D": "25:1"
+      },
+      "answer": "D"
+    },
+    {
+      "question_number": 3,
+      "date_and_shift": "24 June - Shift 2",
+      "question": "Two travelling waves of equal amplitudes and equal frequencies move in opposite directions along a string. They interfere to produce a stationary wave whose equation is given by y = (10 cos pi x sin(2pi t / T)) cm. The amplitude of the particle at x = 4/3 cm will be",
+      "options": {},
+      "answer": "5"
+    },
+    {
+      "question_number": 4,
+      "date_and_shift": "25 June - Shift 1",
+      "question": "The first overtone frequency of an open organ pipe is equal to the fundamental frequency of a closed organ pipe. If the length of the closed organ pipe is 20 cm. The length of the open organ pipe is ___ cm.",
+      "options": {},
+      "answer": "80"
+    },
+    {
+      "question_number": 5,
+      "date_and_shift": "26 June - Shift 2",
+      "question": "A set of 20 tuning forks is arranged in a series of increasing frequencies. If each fork gives 4 beats with respect to the preceding fork and the frequency of the last fork is twice the frequency of the first, then the frequency of last fork is ___ Hz.",
+      "options": {},
+      "answer": "152"
+    },
+    {
+      "question_number": 6,
+      "date_and_shift": "27 June - Shift 1",
+      "question": "An observer moves towards a stationary source of sound with a velocity equal to one-fifth of the velocity of sound. The percentage change in the frequency will be :",
+      "options": {
+        "A": "20%",
+        "B": "10%",
+        "C": "5%",
+        "D": "0%"
+      },
+      "answer": "A"
+    },
+    {
+      "question_number": 7,
+      "date_and_shift": "27 June - Shift 2",
+      "question": "Based on the provided solution content.",
+      "options": {},
+      "answer": "C"
+    },
+    {
+      "question_number": 8,
+      "date_and_shift": "28 June - Shift 1",
+      "question": "Based on the provided solution content.",
+      "options": {},
+      "answer": "B"
+    },
+    {
+      "question_number": 9,
+      "date_and_shift": "28 June - Shift 1",
+      "question": "The velocity of sound in a gas, in which two wavelengths 4.08m and 4.16m produce 40 beats in 12s, will be :",
+      "options": {
+        "A": "282.8 ms^-1",
+        "B": "175.5 ms^-1",
+        "C": "353.6 ms^-1",
+        "D": "707.2 ms^-1"
+      },
+      "answer": "D"
+    },
+    {
+      "question_number": 10,
+      "date_and_shift": "28 June - Shift 2",
+      "question": "A tuning fork of frequency 340 Hz resonates in the fundamental mode with an air column of length 125 cm in a cylindrical tube closed at one end. When water is slowly poured in it, the minimum height of water required for observing resonance once again is ___ cm. (Velocity of sound in air is 340 ms^-1)",
+      "options": {},
+      "answer": "50"
+    },
+    {
+      "question_number": 11,
+      "date_and_shift": "29 June - Shift 1",
+      "question": "A longitudinal wave is represented by x = 10 sin 2pi(nt - x/lambda) cm. The maximum particle velocity will be four times the wave velocity if the determined value of wavelength is equal to :",
+      "options": {
+        "A": "2pi",
+        "B": "5pi",
+        "C": "pi",
+        "D": "5pi/2"
+      },
+      "answer": "B"
+    },
+    {
+      "question_number": 12,
+      "date_and_shift": "29 June - Shift 2",
+      "question": "In an experiment to determine the velocity of sound in air at room temperature using a resonance tube, resonance is observed when the air column has a length of 20.0 cm for a tuning fork of frequency 400 Hz is used. The velocity of the sound at room temperature is 336 ms^-1. The third resonance is observed when the air column has a length of ___ cm.",
+      "options": {},
+      "answer": "104"
+    }
+  ]
+}
